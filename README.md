@@ -1,28 +1,13 @@
-<h1 align="center">Hi there! 👋</h1>
+<h1>Hello there!</h1>
 
-I'm Schofer. I build cross‑platform apps, creative simulations and developer tooling.  
+<h2>About me</h2>
+<p>I'm a self-learned programmer and physics student. I love creating stuff: from simple tooling to advanced systems. For now I'm focused on using my programming skills in my journey through physics.</p>
 
-<div align="center">— developer • maker • lifelong learner —</div>
+<h2>Tech I use</h2>
+<p>I'm mostly keen on web technology and spent most of the time there. I succesfully used <b>React</b> and <b>SolidJS</b> to create web applications. But I didn't stop there. I have begginer level knowledge in <b>C++</b> and semi-advanced in <b>Python</b> and I know some basics of many more languages.</p>
 
-## About Me
+<h2>Plans for future</h2>
+<p>I would love to dedicate my life to exploring physics using computers and the technology I'm familiar with - it will allow me to combine two of my hobbies into a career. But that's way ahead. For the near future I plan on improving my skills and knowledge, so my long-term plans would come true.</p>
 
-I’m an independent developer focused on web and mobile applications, developer tooling and small experimental projects.
-
-💡 Currently working on:
-
-- TaleVault — ethical platform for writers and readers
-- Improving my knowledge and technical skills
-
-## GitHub Stats
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=sch0fer&show_icons=true&theme=default)
-
-![Top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sch0fer&layout=compact&theme=default)
-
-![Public repos](https://img.shields.io/badge/Public%20Repos-12-blue)
-![Followers](https://img.shields.io/github/followers/sch0fer?label=Followers)
-![Following](https://img.shields.io/badge/Following-0-lightgrey)
-
-## Connect with Me
-
-✉️ E-mail: gwiazdonadam@proton.me
+<h2>Current projects</h2>
+<p>Currently, studying takes away too much of my free time, so development of all the projects is on pause. However I'll try to get <a href="">TaleVault</a> working, because I'm really into the premise of this project. </p>
